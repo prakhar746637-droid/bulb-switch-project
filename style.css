@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vw;
+    padding: 20px;
+}
+.switch-container{
+    width: clamp(80px, 20vw, 120px);
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.switch-cover{
+    background-color: gray;
+    height: 100px;
+    width: 80px;
+    box-shadow: 0px 0px 20px rgb(137, 133, 133);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 11px;
+}
+
+.screw{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: darkgray;  
+}
+
+.switch{
+    width: 60%;
+    height: 60%;
+    background: linear-gradient(rgb(166, 165, 165),rgb(83, 81, 81));
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    border-bottom: 4px solid rgb(160, 156, 156);
+    cursor: pointer;
+}
+.switch, .bulb-top, .bulb-bottom{
+    transition: all 0.3s ease;
+}
+.switch:active{
+    transform: translateY(2px);
+}
+
+.on{
+    background: linear-gradient(rgb(83, 81, 81),rgb(166, 165, 165));
+    border-top: 4px solid rgb(160, 156, 156);
+    border-bottom: 1px solid black;
+}
+.bulb-container{
+    width: clamp(120px, 20vw, 180px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.wire{
+    height: 180px;
+    width: 6px;
+    background-color: gray;
+}
+
+.wire-conection{
+    width: 14px;
+    height: 14px;
+    background-color: dimgray;
+    margin-top: -5px;
+    border-radius: 6px 6px 0 0;
+}
+.socket-top{
+    height: 18px;
+    width: 28px;
+    background-color: gray;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 2px solid black;
+    margin-top: -2px;
+}
+
+.socket-bottom{
+    height: 22px;
+    width: 28px;
+    background-color: dimgray;
+    margin-top: -1px;
+}
+
+.socket-back{
+    height: 14px;
+    width: 28px;
+    background-color: gray;
+    opacity: 0.5;
+    border-radius: 50%;
+    margin-top: -8px;
+}
+
+.bulb-top{
+    height: 14px;
+    width: 28px;
+    background-color: lightgray;
+    border-radius: 5px 5px 0 0;
+    margin-top: -6px;
+}
+.bulb-bottom{
+    height: 70px;
+    width: 70px;
+    background-color: lightgrey;
+    border-radius: 50%;
+    margin-top: -5px;
+
+}
+.bulbOn{
+    background-color: lightgoldenrodyellow;
+    box-shadow: 0 0 60px 20px lightyellow;
+}
+@keyframes glow {
+    0% { box-shadow: 0 0 40px 10px lightyellow; }
+    50% { box-shadow: 0 0 80px 25px lightgoldenrodyellow; }
+    100% { box-shadow: 0 0 40px 10px lightyellow; }
+}
+
+.bulbOn{
+    animation: glow 1.5s infinite;
+}
+
+
+@media (max-width: 600px){
+    body{
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 40px;
+    }
+
+    .wire{
+        height: 140px;
+    }
+
+    .bulb-bottom{
+        height: 60px;
+        width: 60px;
+    }
+}
